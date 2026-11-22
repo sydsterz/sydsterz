@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>THE meanest bully voidy [@guitar-butcher](https://github.com/guitar-butcher)
+<sub>THE meanest bully, voidy [@guitar-butcher](https://github.com/guitar-butcher)
 
 <sub>[Ata](https://sydozz.atabook.org)
 
