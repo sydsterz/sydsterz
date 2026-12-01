@@ -6,4 +6,5 @@
 
 creds to voidy for the help LMAO
 
-<img width="250"  alt="IMG_9837" src="https://github.com/user-attachments/assets/a3f3147c-5b0b-4152-91d1-6497c7cec288" />
+
+<img width="300" alt="IMG_4272" src="https://github.com/user-attachments/assets/f38e1843-a70b-458f-aa4a-40bf31936c8a" />
