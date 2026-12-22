@@ -4,7 +4,7 @@
 
 <sub>[Ata](https://sydozz.atabook.org) , [Straw](https://sydsterz.straw.page)
 
-creds to voidy for the help LMAO
 
 
-<img width="300" alt="IMG_4272" src="https://github.com/user-attachments/assets/f38e1843-a70b-458f-aa4a-40bf31936c8a" />
+<img width="300" alt="IMG_4655" src="https://github.com/user-attachments/assets/e593fef1-768a-4a41-9bf0-448e4d1cadc2" />
+
