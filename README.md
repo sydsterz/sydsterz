@@ -2,7 +2,11 @@
 
 <sub>THE meanest bully, [voidy](https://github.com/guitar-butcher)
 
-<sub>[Ata](https://sydozz.atabook.org)  [Straw](https://sydsterz.straw.page) [Rentry](https://rentry.co/sydsterz) [Gunz](https://guns.lol/sydzzxd)
+
+<sub> c+h heavily encouraged
+
+
+<sub>[Ata](https://sydozz.atabook.org)   [Straw](https://sydsterz.straw.page)  [Rentry](https://rentry.co/sydsterz)  [Gunz](https://guns.lol/sydzzxd)
 
 
 
